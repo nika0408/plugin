@@ -1,0 +1,225 @@
+<link href="{$web_css}/vendorsnew_all_20211214102109.css" rel="stylesheet" type="text/css" />
+<link href="{$web_css}/commonsreact_all_20211214102109.css" rel="stylesheet" type="text/css" />
+<link href="{$web_css}/item_all_20211214102109.css" rel="stylesheet" type="text/css" />
+
+ <script src="/template/default/skin/js/jQuery.js"></script>
+<script type="text/javascript" src="{$web_js}/jquery-1.9.1.min.js"></script>
+<script src="{$web_js}/layer.js" defer></script>
+<link rel="stylesheet" href="{$web_css}/layer.css">
+
+<div id="root-body">
+	<div class="_2oidPJDaXY _2oidPJDaXY">
+		<div class="_2Ln9WzQJCC _2CR4_4wd8n">
+			<div class="_1bzCIGpyP6 _3a-jZNt8IN _4Yy5n6OiGi">
+				<div data-id="ItemPage-BreadCrumb" class="_31x5eJt0CX">
+					<div class="_1l56AsuBBT">
+						<ol itemscope="" itemType="">
+
+							{if $cType.parents}
+							{foreach $cType.parents as $key=>$cate}
+							{if $cate.title}
+							<li itemProp="itemListElement" itemscope="" itemType=""><a class="_1-Pm7x6MqD RTIHQX-u2M" itemProp="item" href="{:buildurl('list', 'id='.$cate.id, $current_site)}"><span
+									 itemProp="name">{$cate.title}</span></a>
+								<meta itemProp="position" content="{$key}" />
+							</li>
+							{/if}
+							{/foreach}
+							{/if}
+							{if $cateInfo.id}
+							<li itemProp="itemListElement" itemscope="" itemType=""><a class="_1-Pm7x6MqD RTIHQX-u2M" itemProp="item" href="{:buildurl('list', 'id='.$cateInfo.id, $current_site)}"><span
+									 itemProp="name">{$cate.title}</span></a>
+								<meta itemProp="position" content="4" />
+							</li>
+							{/if}
+
+
+						</ol>
+					</div>
+				</div>
+			</div>
+			<div class="_2CdjxFiLp1 _3a-jZNt8IN">
+				<div data-id="ItemPage-Slider" class="_2AWtWi_Cud _3WUSoaaPMC _1zzOGcx-Fj _2w8vg2Ek5K">
+					<div class="_3mXtqvNbUZ">
+						<div class="thumb-slider" data-id="ItemPage-ThumbSlider">
+							<div class="slick-slider slick-vertical slick-initialized" dir="ltr">
+								<div class="_1zo1VhQt82 slick-arrow slick-prev slick-disabled"><svg width="30px" height="30px" viewBox="0 0 50 80"
+									 style="transform:rotate(-90deg)">
+										<polyline fill="none" stroke="#313131" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" points="8,8 40,40 8,72"></polyline>
+									</svg></div>
+								<div class="slick-list">
+									<div class="slick-track" style="width:166.66666666666669%;left:0%">
+
+										<div data-index="0" class="slick-slide slick-active slick-current" tabindex="-1" aria-hidden="false" style="outline:none;width:20%">
+											<div>
+												<div class="_3BDydQYkVQ active-thumb" style="padding-top:133.33333333333331%"><img class="_3J6-Vs_NDI" src="{$info.pic}"
+													 style="height:100%;opacity:1" alt="{$info.title}" data-index="0" itemProp="image" /></div>
+											</div>
+										</div>
+
+										{if $info.more.images}
+										{foreach $info.more.images as $key=>$v}
+										<div data-index="{$key}" class="slick-slide slick-active slick-current" tabindex="-1" aria-hidden="" style="outline:none;width:20%">
+											<div>
+												<div class="_3BDydQYkVQ active-thumb" style="padding-top:133.33333333333331%"><img class="_3J6-Vs_NDI" src="{$v}"
+													 style="height:100%;opacity:1" alt="{$info.title}" data-index="{$key}" itemProp="image" /></div>
+											</div>
+										</div>
+										{/foreach}
+										{/if}
+
+
+
+									</div>
+								</div>
+								<div class="_1zo1VhQt82 slick-arrow slick-next"><svg width="30px" height="30px" viewBox="0 0 50 80" style="transform:rotate(90deg)">
+										<polyline fill="none" stroke="#313131" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" points="8,8 40,40 8,72"></polyline>
+									</svg></div>
+							</div>
+						</div>
+						<div class="mainSliderContainer" data-id="ItemPage-MainImage">
+							<div style="-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;cursor:crosshair"
+							 class="_3mq8hlybvi">
+								<div style="position:relative"><img srcSet="" src="{$info.pic}" alt="{$info.title}" style="width:100%;display:block;cursor:default" />
+									<div style="position:absolute;box-sizing:border-box;pointer-events:none;width:0px;height:0px;top:0;overflow:hidden;left:0px;opacity:0;transition:opacity 0.4s ease;z-index:100;border:1px solid #000;box-shadow:none"><img
+										 src="//images.luisaviaroma.cn/Zoom74I/GZU/117_877f126b-3037-4c93-b68a-054dbef3ae3c.JPG" alt="ADIDAS ORIGINALS - ADIDAS ORIGINALS - 黑色/白色"
+										 style="position:absolute;box-sizing:border-box;display:block;top:0;left:0;transform:translate(0px, 0px);z-index:1;visibility:visible;width:auto" /></div>
+									<div style="position:absolute;width:NaNpx;height:NaNpx;left:0;top:0;box-sizing:border-box;transform:translate(0px, 0px);border:1px solid #fff;opacity:0;transition:opacity 0.4s ease;z-index:15;pointer-events:none"></div>
+									<div style="background-color:#000;position:absolute;box-sizing:border-box;top:0;left:0;width:0px;height:0px;z-index:10;transition:opacity 0.4s ease;opacity:0;transform:scale3d(1,1,1);pointer-events:none"></div>
+									<div style="background-color:#000;position:absolute;box-sizing:border-box;width:0px;top:0px;left:0;height:NaNpx;z-index:10;transition:opacity 0.4s ease;opacity:0;transform:scale3d(1,1,1);pointer-events:none"></div>
+									<div style="background-color:#000;position:absolute;box-sizing:border-box;top:0px;right:0;width:0px;height:NaNpx;z-index:10;transition:opacity 0.4s ease;opacity:0;transform:scale3d(1,1,1);pointer-events:none"></div>
+									<div style="background-color:#000;position:absolute;box-sizing:border-box;top:0px;width:0px;height:0px;z-index:10;transition:opacity 0.4s ease;opacity:0;transform:scale3d(1,1,1);pointer-events:none"></div>
+								</div>
+							</div>
+							<div class="_1zo1VhQt82 _1WMmsLCxwg _16EQd6MJBw"><svg width="30px" height="30px" viewBox="0 0 50 80" style="transform:rotate(-180deg)">
+									<polyline fill="none" stroke="#d2d2d2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" points="8,8 40,40 8,72"></polyline>
+								</svg></div>
+							<div class="_1zo1VhQt82 _1H9yQ9fEfc"><svg width="30px" height="30px" viewBox="0 0 50 80" style="transform:rotate(0deg)">
+									<polyline fill="none" stroke="#313131" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" points="8,8 40,40 8,72"></polyline>
+								</svg></div>
+							<div class="mainSliderTags" data-id="ItemPage-Tags">
+								<div>
+									<div class="tSGzLMD9Sc"></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div data-id="ItemPage-Info" class="_2AWtWi_Cud _3WUSoaaPMC _2Hm1RWYupR">
+					<div class="_3c-Xb0ici3 _2UJ64cTsEf _3a-jZNt8IN">
+						<div class="_2AWtWi_Cud">
+							<h1 class="_3KH2lD7Bul OEAABSIySA _2L3YflYs96 _23JEyIeWy9 _3BzRF667X0" style="margin-bottom:"><a title="ADIDAS ORIGINALS"
+								 class="_1Fmc1mgbr3" href="/zh-cn/shop/%e7%94%b7%e5%a3%ab/adidas-originals?lvrid=_gm_d140" data-id="ItemPage-Designer">{$info.title}</a>
+								<span class="_3AZ_TDFyuO" data-id="ItemPage-Description">{$info.category.title}</span></h1>
+							<div class="_1xWKPrJPgF">
+								<div itemProp="offers" itemscope="" itemType="" class="aatyzvJ8ab _1J6Ibx_-ay _2urUnAmjUe _1G1843RFUc _3TYdhAEX_5"
+								 data-id="ItemPage-Price"><strong class="_2WicyeKNDZ">¥ {$info.selling_price}</strong>
+									<meta itemProp="price" content="¥ {$info.selling_price}" />
+								</div>
+							</div>
+						</div>
+					</div>
+					
+					<div data-id="ItemPage-Buttons" class="_10QjTzJ5-N _3a-jZNt8IN">
+						<div class="_2AWtWi_Cud _10QjTzJ5-N"><button type="button" class="zL03HxKRRL h27AqpZxuH" data-id="ItemPage-AddToCartButton" onclick="add_gwc()">
+								<div>放入我的购物车</div>
+							</button></div>
+							<input type="hidden" id="pid" value="{$info.id}" />
+						<!-- <div class="_2AWtWi_Cud _10QjTzJ5-N"><button type="button" class="zL03HxKRRL _3AdDtTyakC h27AqpZxuH" aria-label="加入心愿清单"
+							 data-id="ItemPage-WishlistButton">
+								<div><span class="eBETMHJ8oB _3gpsNWCI0Y _1KWjpB_yrC" style="font-size:1em"></span>加入心愿清单</div>
+							</button></div> -->
+					</div>
+					<div class="_3a-jZNt8IN">
+						<div class="_2AWtWi_Cud _1ddlyldUQW _2UJ64cTsEf">
+							<div data-id="ItemPage-AccordionInfo">
+								<div>
+									<div class="_2BJqZv-PjF _2NGO1T_pK2">
+										<div class="oh2X-aeJPf _3oI8PeP5Z- _3pUjKjwfsd _3FkvaDYLNC _3zynR_EllV">
+											<div class="tMM4BLUfMw" data-id="产品详情">
+												<h2 class="_3KH2lD7Bul Ddemo2SgVl uwaw_BicXv _2L3YflYs96 _23JEyIeWy9" style="margin-bottom:0">产品详情</h2><span
+												 class="eBETMHJ8oB _2zOZmtSWmU" style="font-size:16px"></span>
+											</div>
+										</div>
+										<div class="_24n4GSb7AI fhbZS2V8Jl" style="max-height:200px">
+											<div class="_3X7-3I7k09">
+												<ul class="_3F3qeCo1TF _30Csx0Ku--">
+													{$info.more.content|raw}
+												</ul>
+											</div>
+										</div>
+									</div>
+									<div class="_2BJqZv-PjF _2NGO1T_pK2">
+										<div class="oh2X-aeJPf _3oI8PeP5Z- _3pUjKjwfsd _3FkvaDYLNC _3zynR_EllV">
+											<div class="tMM4BLUfMw" data-id="更多详情?">
+												<h2 class="_3KH2lD7Bul Ddemo2SgVl uwaw_BicXv _2L3YflYs96 _23JEyIeWy9" style="margin-bottom:0">更多详情?</h2><span
+												 class="eBETMHJ8oB _30Kyi3eo8U" style="font-size:16px"></span>
+											</div>
+										</div>
+										<div class="_24n4GSb7AI fhbZS2V8Jl" style="max-height:0px">
+											<div class="_3X7-3I7k09"></div>
+										</div>
+									</div>
+									<div class="_2BJqZv-PjF _2NGO1T_pK2">
+										<div class="oh2X-aeJPf _3oI8PeP5Z- _3pUjKjwfsd _20fpjOmF7T _3FkvaDYLNC _3zynR_EllV">
+											<div class="tMM4BLUfMw" data-id="赠送礼物">
+												<h2 class="_3KH2lD7Bul Ddemo2SgVl uwaw_BicXv _2L3YflYs96 _23JEyIeWy9" style="margin-bottom:0">赠送礼物</h2><span
+												 class="eBETMHJ8oB _30Kyi3eo8U" style="font-size:16px"></span>
+											</div>
+										</div>
+										<div class="_24n4GSb7AI fhbZS2V8Jl" style="max-height:0px">
+											<div class="_3X7-3I7k09">
+												<p class="_9iK_NgnwFA _10QjTzJ5-N"><strong>您选择，他们决定，我们发送</strong></p>
+												<p class="_9iK_NgnwFA _2UJ64cTsEf">登录账户，输入收礼人的信息并留言。收礼人将收到留言，可选择尺码和/或颜色并接收礼物。鼠标轻点好礼送出！</p>
+												<div class="_3a-jZNt8IN">
+													<div class="_2AWtWi_Cud _3WUSoaaPMC"><button type="button" class="zL03HxKRRL _3AdDtTyakC h27AqpZxuH _1QbZBB6FDT">
+															<div><span class="eBETMHJ8oB _2OVusrB6Tu _1KWjpB_yrC" style="font-size:1em"></span>赠送礼物</div>
+														</button></div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+
+
+<script>
+	function add_gwc(){
+		var pid=$.trim($("#pid").val());
+		$.ajax({
+			
+			url:'/User/add_gwc',
+			
+			method:'post',
+			
+			data: {
+				pid:pid
+			},
+			
+			dataType:'JSON',
+			
+			beforeSend:function(){
+			
+				layer.load(0, {shade: false});
+			
+			},
+			
+			success:function(res){
+				layer.closeAll();
+				layer.alert(res.msg);
+			
+			},
+			
+		
+			
+		});
+	}
+</script>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<title></title>
+	
+	<link rel="stylesheet" type="text/css" href="tooltipster.bundle.min.css"/>
+	
+	<script src="jquery-1.9.1.min.js" type="text/javascript" charset="utf-8"></script>
+	<script src="tooltipster.bundle.js" type="text/javascript" charset="utf-8"></script>
+</head>
+<body>
+	<style type="text/css">
+		td{
+			width: 50px;
+			height: 100px;
+		}
+		.tooltip_templates{
+			display: none;
+		}
+	</style>
+	<table border="" cellspacing="" cellpadding="">
+		<tr class="tooltip" data-tooltip-content="#tooltip_content1">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="tooltip" data-tooltip-content="#tooltip_content2">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr class="tooltip" data-tooltip-content="#tooltip_content3">
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+	</table>
+	
+	<div class="tooltip_templates">
+	    <div id="tooltip_content1">
+			<ul>
+				<li><img src="pdf-img.jpg" /> <span>This is the content of my tooltip!</span></li>
+			</ul>
+	    </div>
+	    <div id="tooltip_content2">
+			<ul>
+				<li><img src="pdf-img.jpg" /> <span>This is the content of my tooltip!</span></li>
+			</ul>
+	    </div>
+	    <div id="tooltip_content3">
+			<ul>
+				<li><img src="pdf-img.jpg" /> <span>This is the content of my tooltip!</span></li>
+			</ul>
+	    </div>
+	</div>
+	
+	
+	 <script>
+		$(document).ready(function() {
+			$('.tooltip').tooltipster({
+				interactive:true,
+				delay:100,
+			});
+		});
+	</script>
+	
+</body>
+</html>

@@ -1,0 +1,71 @@
+<div class="more_a">
+         <a href="javascript:void(0)" >了解更多&nbsp;&nbsp;&nbsp;></a>
+</div>
+
+
+
+
+
+
+
+.more_a {
+    text-align: center;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    background: white;
+    color: rgb(143, 141, 141);
+}
+
+.more_a div {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    background: rgba(0, 0, 0, 0.342);
+    position: absolute;
+	z-index: 11;
+    animation: bian 1s linear 1  forwards; 
+} @keyframes bian {
+    0% {
+        opacity: 1;
+        transform: scale(1)
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(18)
+    }
+}
+
+
+
+
+
+var x = $('.more_a').width();
+var y = $('.more_a').height();
+$('.more_a').mouseenter(function(){
+	$('.section1 .more_a a').css('color','#fff')
+	var rand_x = Math.floor((Math.random()*x)+1);
+	var rand_y = Math.floor((Math.random()*y)+1);
+	var div = document.createElement('div');
+	div.style.left = rand_x + 'px';
+	div.style.top = rand_y + 'px';
+// 	var r = Math.floor(Math.random() * 256)
+// 	var g = Math.floor(Math.random() * 256)
+// 	var b = Math.floor(Math.random() * 256)
+	var r = 255;
+	var g = Math.floor(Math.random() * 140+30);
+	console.log(g)
+	var b = 70;
+	div.style.background = "rgb(" + r + ',' + g + ',' + b + ")";
+	$('.more_a').append(div);
+});
+
+
+
+
+
+
+
+
+

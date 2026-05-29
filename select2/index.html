@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="select2.min.css" />
+	<script src="jquery-1.9.1.min.js" type="text/javascript" charset="utf-8"></script>
+	<script src="select2.min.js" type="text/javascript" charset="utf-8"></script>
+</head>
+<body>
+	<style type="text/css">
+		*{margin: 0;padding: 0;box-sizing: border-box;}
+		select{width:200px;}
+	</style>
+	<select name="" id="">
+		<option value="1">1</option>
+		<option value="2">2</option>
+		<option value="3">3</option>
+	</select>
+	<select name="" id="" multiple="multiple">
+		<option value="1">1</option>
+		<option value="2">2</option>
+		<option value="2">2</option>
+		<option value="2">2</option>
+		<option value="2">2</option>
+		<option value="2">2</option>
+		<option value="2">2</option>
+		<option value="2">2</option>
+		<option value="3">3</option>
+	</select>
+	<script type="text/javascript">
+		$('select').select2();
+	</script>
+</body>
+</html>

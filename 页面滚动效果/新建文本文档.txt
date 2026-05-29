@@ -1,0 +1,133 @@
+	<div class="application-container" id="application-container">
+		<div class="application-sticky">
+
+			<!-- 背景视频：全屏铺满，循环播放 -->
+			<video class="application-video" id="app-video" src="{$web_images}/appVideo.mp4" playsinline loop
+				preload="auto" muted></video>
+
+			<!-- 文字 + 底部装饰 -->
+			<div class="application-text" id="app-text">
+				<div class="atit">产品应用</div>
+				<div class="btit">太阳能硅片切割</div>
+				<img src="{$web_images}/appImg1.svg" alt="">
+			</div>
+
+		</div>
+	</div>
+
+	<script src="{$web_js}/gsap.min.js"></script>
+	<script src="{$web_js}/ScrollTrigger.min.js"></script>
+	<style type="text/css">
+		.application-container {
+			height: 150vh;
+			position: relative;
+		}
+
+		.application-sticky {
+			position: sticky;
+			top: 8rem;
+			width: 100%;
+			height: calc(100vh - 8rem);
+			background: #F5F5F5;
+			overflow: hidden;
+		}
+
+		.application-video {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			display: block;
+			opacity: 0;
+			transform: scale(0.76);
+		}
+
+		.application-text {
+			position: absolute;
+			bottom: 0;
+			left: 0;
+			width: 100%;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: flex-end;
+			opacity: 0;
+			transform: translateY(40%);
+			height: 100%;
+			background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #ffffff 100%), linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #ffffff 100%), linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #ffffff 100%), linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #ffffff 100%), linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #ffffff 100%), linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #ffffff 100%), linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #ffffff 100%), linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #ffffff 100%);
+			will-change: transform;
+		}
+
+		.application-text .atit {
+			font-size: var(--font18);
+		}
+
+		.application-text .btit {
+			font-size: var(--font48);
+			font-weight: bold;
+			margin: 1rem 0 5rem;
+		}
+
+		.application-text img {
+			display: block;
+			height: 50%;
+		}
+	</style>
+	<script>
+		gsap.registerPlugin(ScrollTrigger);
+
+		// ====== 滚动驱动动画 ======
+		const container = document.getElementById('application-container');
+		const video = document.getElementById('app-video');
+		const textOverlay = document.getElementById('app-text');
+
+
+		// 阶段1：视频从缩小状态放大到正常 + 淡入
+		gsap.timeline({
+			scrollTrigger: {
+				trigger: container,
+				start: 'top 100%',
+				end: 'top 50%',
+				scrub: 1,
+			}
+		}).to(video, {
+			scale: 1,
+			opacity: 1,
+			duration: 1,
+			ease: 'power2.out',
+		}, 0);
+
+		// 阶段2：文字从下方上移 + 淡入（与阶段1同时进行）
+		gsap.timeline({
+			scrollTrigger: {
+				trigger: container,
+				start: 'top 0%',
+				end: 'bottom 100%',
+				scrub: 1,
+			}
+		}).to(textOverlay, {
+			y: 0,
+			opacity: 1,
+			duration: 1,
+			ease: 'power2.out',
+		}, 0);
+
+		// ====== 视频自动播放 ======
+		// 当视频进入视口时自动播放
+		ScrollTrigger.create({
+			trigger: container,
+			start: 'top center',
+			end: 'bottom center',
+			onEnter: () => {
+				video.play().catch(() => {});
+			},
+			onLeave: () => {
+				video.pause();
+			},
+			onEnterBack: () => {
+				video.play().catch(() => {});
+			},
+			onLeaveBack: () => {
+				video.pause();
+			},
+		});
+	</script>

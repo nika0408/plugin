@@ -1,0 +1,1 @@
+bounty.default({el '.number1',lineHeight 1,value '6',initialValue '0',animationDelay 2000});

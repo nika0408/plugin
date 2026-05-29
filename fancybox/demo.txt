@@ -1,0 +1,10 @@
+<a href="image-a.jpeg" data-fancybox="group" data-caption="title">
+  <img src="thumbnail-a.jpeg" alt="title" />
+</a>
+
+Fancybox.bind("[data-fancybox]", {
+  // Your custom options
+});
+
+
+https://fancyapps.com/fancybox/get-started/usage/

@@ -1,0 +1,30 @@
+<div class="wrapper">
+  <div class="content">
+    ...
+  </div>
+  <div class="sidebar">
+    ...
+  </div>
+</div>
+
+
+
+<script type="text/javascript" src="http://code.jquery.com/jquery.min.js"></script>
+<script type="text/javascript" src="theia-sticky-sidebar.js"></script>
+<script type="text/javascript">
+  jQuery(document).ready(function() {
+    jQuery('.sidebar').theiaStickySidebar({
+      // Settings
+      additionalMarginTop: 30
+    });
+  });
+</script>
+
+
+containerSelector：侧边栏的父容器元素。如果没有指定直接使用侧边栏的父元素。
+additionalMarginTop：可选值。指定侧边栏的顶部 margin 值，单位像素，默认为 0 像素。
+additionalMarginBottom：可选值。指定侧边栏的底部 margin 值，单位像素，默认为 0 像素。
+updateSidebarHeight：是否更新侧边栏的高度。默认为 true。
+minWidth：如果侧边栏的宽度小于这个值，将恢复为正常尺寸。默认值为 0。（该选项用于响应式设计）
+defaultPosition：侧边栏必须是非 static 的定位方式。默认为 relative 定位方式。
+namespace：绑定事件的命名空间。默认为 TSS。

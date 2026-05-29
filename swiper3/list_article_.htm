@@ -1,0 +1,52 @@
+
+<div class="nyBanner circleBox getHeight">
+	<div class="hBg">
+		<img class="pcimg" src="{$web_images}/pcSize.png" alt="" />
+		<img class="wapimg" src="{$web_images}/wapSize.png" alt="" />
+	</div>
+	<div class="nr">
+		<div class="w1360 zindex9">
+			<div class="Nbdesc ct">
+				{$cateInfo.description|raw}
+			</div>
+		</div>
+	</div>
+	<div class="circleDX s50"></div>
+	<div class="circleDX s125"></div>
+	<div class="circleDX s200"></div>
+	<div class="circleDX s320"></div>
+	<div class="circleDX s520"></div>
+	<!-- <div class="w1620"><div class="indLine"></div></div> -->
+</div>
+
+<div class="xwListBox">
+	<div class="w1125">
+		<div class="newsSelList">
+			{volist name="menus[$cType[id]][$cType[id]]" id="market"}
+			{if $market.status == 1 && ($market.nav == 1 || $market.nav == 3)}
+			{if $i != 1}
+			<span>&nbsp;|&nbsp;</span>
+			{/if}
+			<a class="{if $market[id]==$cateInfo[id]}active{/if}" href="{:buildurl('index', 'id='.$market.id, $current_site)}">{$market.title}</a>
+			{/if}
+			{/volist}
+		</div>
+		<div class="xwList">
+			{volist name="data" id="item"}
+			<a href="{:buildurl('show', 'id='.$item.id, $current_site)}" class="xwItem">
+				<div class="img"><img src="{$item.pic}" alt="{$item.title}"></div>
+				<div class="desc">
+					<div class="atit">/{$item.update_at|date="Y.m.d"}/</div>
+					<div class="btit">{$item.title}</div>
+					<div class="ctit">{$item.description|raw}</div>
+					<div class="dtit"><img src="{$web_images}/rightIcon1.png" ></div>
+				</div>
+			</a>
+			{/volist}
+		</div>
+		<div class="pagesDiv" id="pages">
+			{:get_pagestr($data->render(), $page_str)}
+			<div class="pageCircle"></div>
+		</div>
+	</div>
+</div>
